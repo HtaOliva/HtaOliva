@@ -5,9 +5,7 @@
 
 #
 
-<div align="center">
-  <img src="dark_mode.svg" alt="Ágata Oliveira - perfil" />
-</div>
+<p align="center">Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Pernambuco. Busco constantemente novos desafios na área de tecnologia, com dedicação em adquirir e aplicar conhecimentos para desenvolver soluções criativas.</p>
 
 #
 
