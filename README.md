@@ -1,11 +1,22 @@
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&weight=100&duration=9991&pause=937&color=F7C5DE&width=435&lines=%E2%9C%A7%E2%8B%84+Bem-vindos+ao+meu+perfil+%E2%8B%84%E2%9C%A7;%E2%9C%A7%E2%8B%84+Bienvenidos+a+mi+perfil+%E2%8B%84%E2%9C%A7;%E2%9C%A7%E2%8B%84+Welcome+to+my+profile+%E2%8B%84%E2%9C%A7" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&weight=500&duration=9991&pause=937&color=B8325A&center=true&vCenter=true&width=435&lines=%E2%9C%A7%E2%8B%84+Bem-vindos+ao+meu+perfil+%E2%8B%84%E2%9C%A7;%E2%9C%A7%E2%8B%84+Bienvenidos+a+mi+perfil+%E2%8B%84%E2%9C%A7;%E2%9C%A7%E2%8B%84+Welcome+to+my+profile+%E2%8B%84%E2%9C%A7" alt="Typing SVG" />
   </a>
 </div>
 
 #
 
-<p align="center">Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Pernambuco. Busco constantemente novos desafios na área de tecnologia, com dedicação em adquirir e aplicar conhecimentos para desenvolver soluções criativas.</p>
+<p align="center">
+  Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Pernambuco, em Recife. Busco constantemente novos desafios na área de tecnologia, com dedicação em adquirir e aplicar conhecimentos para desenvolver soluções criativas.
+</p>
+
+<p align="center">
+  Programo em <b>JavaScript</b>, <b>Python</b> e <b>Java</b>, além de HTML, CSS, SQL e JSON, usando VS Code e IntelliJ IDEA entre Windows 11, Linux e Android.
+  Fora do código, gosto de criar sites, testar sistemas (QA), caçar bugs e montar e consertar PCs. Falo português, espanhol e inglês.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/htamarf">LinkedIn</a> · <a href="mailto:agataolivaf@gmail.com">agataolivaf@gmail.com</a>
+</p>
 
 #
 
