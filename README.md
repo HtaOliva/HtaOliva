@@ -9,7 +9,7 @@
   Estudante de Análise e Desenvolvimento de Sistemas no Senac Pernambuco, em Recife. Gosto de entender como as coisas funcionam por dentro do código que roda no navegador ao hardware que eu mesma monto e conserto.
 </p>
 
-<p align="center">
+<p>
   ✧ JavaScript, Python e Java<br>
   ✧ Sites, QA e caça a bugs<br>
   ✧ Montando e consertando PCs nas horas vagas<br>
