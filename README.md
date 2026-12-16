@@ -5,18 +5,7 @@
 
 #
 
-<p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Pernambuco, em Recife. Busco constantemente novos desafios na área de tecnologia, com dedicação em adquirir e aplicar conhecimentos para desenvolver soluções criativas.
-</p>
-
-<p align="center">
-  Programo em <b>JavaScript</b>, <b>Python</b> e <b>Java</b>, além de HTML, CSS, SQL e JSON, usando VS Code e IntelliJ IDEA entre Windows 11, Linux e Android.
-  Fora do código, gosto de criar sites, testar sistemas (QA), caçar bugs e montar e consertar PCs. Falo português, espanhol e inglês.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/htamarf">LinkedIn</a> · <a href="mailto:agataolivaf@gmail.com">agataolivaf@gmail.com</a>
-</p>
+<p align="center">Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac Pernambuco. Busco constantemente novos desafios na área de tecnologia, com dedicação em adquirir e aplicar conhecimentos para desenvolver soluções criativas.</p>
 
 #
 
